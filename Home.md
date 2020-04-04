@@ -13,4 +13,4 @@ MapLap Project is a converter image of geometric patter in files such as photogr
 ## How does it work ?
 * For Interface we use **tkinter** library.
 * For Detector we use **OpenCV** library. Mostly it is Hough Transform for lines and circles.
-* For LaTeX operations we use PyLaTeX library.
+* For LaTeX operations we use **PyLaTeX** library.
